@@ -1,0 +1,5 @@
+# Production
+The production instance of LearnLytics is connected to the Remindo instance at `https://uudemo.remindotoets.nl/api/v1`. No one in the LearnLytics team has admin access to this server as it runs all of the university's Remindo exams. If there are issues accessing the API contact someone from Remindo or [Patrick](mailto:P.P.T.vanderVeer@uu.nl) who is the university's admin for Remindo.
+
+# Development (Intelearn)
+The testing instance of LearnLytics is connected to the Remindo instance at `https://learnlytics.preview.remindotoets.nl/api/v1`. To reach the administrative panel of the API you must first log in to https://learnlytics.preview.remindotoetsmanager.nl, note the `manager` (contact an authorized team member for log in credentials). From there go to the `distribution` page, on the right side above the search bar there will be a `log in` button. From here you will be redirected to https://learnlytics.preview.remindotoets.nl where you can navigate to `beheer -> instellingen -> API`.
